@@ -1,0 +1,55 @@
+# .gitignore para proyecto Vite + React
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Build / output
+dist/
+build/
+out/
+public/build/
+.vite/
+.cache/
+
+# Environment variables
+.env
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs / editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+
+# Testing / coverage
+coverage/
+nyc_output/
+
+# Misc
+.eslintcache
+.parcel-cache/
+*.tgz
+*.zip
+*.bak
+*.tmp
+
+# Optional: lockfiles (uncomment if you don't want to commit lockfiles)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
